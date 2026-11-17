@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:super_form/super_form.dart';
 import 'package:super_form_example/github_link.dart';
 import 'package:super_form_example/result_dialog.dart';

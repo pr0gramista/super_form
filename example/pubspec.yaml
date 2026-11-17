@@ -11,6 +11,7 @@ dependencies:
   equatable: ^2.0.2
   flutter:
     sdk: flutter
+  material_ui: ^1.11.1
   password_strength: null
   super_form:
     path: ../

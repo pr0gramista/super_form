@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:super_form/super_form.dart';
 import 'package:super_form_example/burritox/burrito_list.dart';
 import 'package:super_form_example/burritox/form.dart';
