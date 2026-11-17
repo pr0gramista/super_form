@@ -1,3 +1,7 @@
+
+## 1.2.0
+* Flutter 3.5.0 compatibility
+
 ## 1.1.1
 * Loosen Dart version requirement
 * Update dependencies
