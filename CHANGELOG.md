@@ -1,3 +1,5 @@
+## 1.2.1
+* Adds `DropdownMenuSuperFormField`
 
 ## 1.2.0
 * Flutter 3.5.0 compatibility
