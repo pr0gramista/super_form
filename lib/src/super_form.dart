@@ -9,6 +9,7 @@ import 'package:super_form/super_form.dart';
 
 export 'enums.dart';
 export 'fields/checkbox_super_form_field.dart';
+export 'fields/dropdown_menu_super_form_field.dart';
 export 'fields/dropdown_super_form_field.dart';
 export 'fields/radio_super_form_field.dart';
 export 'fields/slider_super_form_field.dart';
